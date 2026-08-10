@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.dashboard-body {
+    background-color: #f8fafc !important;
+}
+body {
+    background-color: #f7f9fc;
+    color: #111b3a;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar-wrapper {
+    width: 260px;
+    background-color: #2563eb;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.sidebar-wrapper .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    border-radius: 12px;
+    padding: 12px 15px !important;
+    margin: 4px 0;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.sidebar-wrapper .nav-link i {
+    font-size: 1.2rem;
+}
+
+.sidebar-wrapper .nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.sidebar-wrapper .nav-link.active {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    font-weight: 600;
+}
+#logo {
+    font-size: 28px;
+    margin-right: 10px;
+}
+.main-content {
+    flex: 1;
+    padding: 28px 32px;
+    overflow: hidden;
+}
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.page-header p {
+    font-size: 13px;
+    color: #6c7690;
+    margin: 0;
+}
+.page-header i {
+    cursor: pointer;
+}
+.achievement-summary {
+    background-color: white;
+    border-radius: 14px;
+    padding: 25px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+.summary-label {
+    display: block;
+    font-size: 12px;
+    color: #3564df;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.summary-text h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+    color: #16213e;
+}
+.summary-text p {
+    font-size: 12px;
+    color: #7b8498;
+    margin: 0;
+}
+.summary-text strong {
+    color: #315fe3;
+}
+.achievement-progress {
+    width: 220px;
+}
+.achievement-number {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 8px;
+}
+.achievement-number strong {
+          font-size: 30px;
+          color: #315fe3;
+}
+.achievement-number span {
+    font-size: 14px;
+    color: #8a93a5;
+    margin-left: 3px;
+}
+.achievement-progress .progress {
+    height: 8px;
+    background-color: #edf1f7;
+    border-radius: 20px;
+    margin-bottom: 7px;
+}
+.achievement-progress .progress-bar {
+    background-color: #315fe3;
+    border-radius: 20px;
+}
+.achievement-progress > span {
+    font-size: 10px;
+    color: #7e879a;
+}
+.achievement-section {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+.section-title h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+.section-title p {
+    font-size: 11px;
+    color: #8a93a5;
+    margin: 0;
+}
+.achievement-filter {
+    width: 120px;
+    font-size: 11px;
+    border-color: #e1e5ed;
+    box-shadow: none;
+}
+.achievement-filter:focus {
+    border-color: #315fe3;
+    box-shadow: none;
+}
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+.achievement-card {
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    transition: 0.3s;
+}
+.achievement-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.06);
+}
+.achievement-icon {
+    width: 58px;
+    height: 58px;
+
+    min-width: 58px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+.achievement-icon.blue {
+    background-color: #e8efff;
+    color: #3264df;
+}
+.achievement-icon.green {
+    background-color: #e4f8ee;
+    color: #18a36b;
+}
+.achievement-icon.purple {
+    background-color: #eee8ff;
+    color: #7652df;
+}
+.achievement-icon.orange {
+    background-color: #fff0dd;
+    color: #f29a22;
+}
+.achievement-icon.pink {
+    background-color: #ffe8f0;
+    color: #e84c82;
+}
+.achievement-icon.cyan {
+    background-color: #e3f7fb;
+    color: #159bb1;
+}
+.achievement-icon.loched-icon {
+    background-color: #f0f2f5;
+    color: #9aa2b1;
+}
+
+.achievement-info {
+    flex: 1;
+}
+.achievement-info h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #17213d;
+}
+.achievement-info p {
+    font-size: 11px;
+    color: #7c8598;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+.achievement-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+.unlocked-status {
+    color: #18a36b;
+}
+.locked-status {
+    color: #9aa2b1;
+}
+.achievement-card.locked {
+    background-color: #fafbfc;
+
+    opacity: 0.75;
+}
+@media (max-width: 1000px) {
+
+    .sidebar-wrapper {
+        width: 200px;
+    }
+
+    .main-content {
+        padding: 22px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+@media (max-width: 700px) {
+
+    .sidebar-wrapper {
+        display: none;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .achievement-summary {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .achievement-progress {
+        width: 100%;
+    }
+
+    .page-header h1 {
+        font-size: 23px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .achievement-card {
+        padding: 14px;
+    }
+
+    .achievement-icon {
+        width: 48px;
+        height: 48px;
+
+        min-width: 48px;
+
+        font-size: 19px;
+    }
+
+}

@@ -1,0 +1,162 @@
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.dashboard-body {
+    background-color: #f8fafc !important;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar-wrapper {
+    width: 260px;
+    background-color: #2563eb;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.sidebar-wrapper .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    border-radius: 12px;
+    padding: 12px 15px !important;
+    margin: 4px 0;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.sidebar-wrapper .nav-link i {
+    font-size: 1.2rem;
+}
+
+.sidebar-wrapper .nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.sidebar-wrapper .nav-link.active {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    font-weight: 600;
+}
+
+.main-content-wrapper {
+    flex: 1;
+    padding: 40px;
+    background-color: #f8fafc;
+}
+
+.dashboard-card {
+    border: none !important;
+    border-radius: 24px !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03) !important;
+    background: #ffffff;
+}
+
+.main-wrapper {
+    padding: 30px;
+}
+
+.main-content {
+    position: relative;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.btn-add {
+    background-color: #3b82f6;
+    border: none;
+}
+
+.filter-btn {
+    background-color: #f3f4f6;
+    color: #4b5563;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.task-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.task-checkbox #check{
+    width: 20px;
+    height: 20px;
+    border: 2px solid #2563eb;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: white;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease;
+}
+.task-checkbox.checked i {
+    color: white !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    line-height: 1 !important;
+    display: block !important;
+}
+
+.custom-progress {
+    background-color: #2563eb;
+}
+
+.badge-math {
+    background-color: #e0e7ff;
+    color: #4338ca;
+}
+
+.badge-physics {
+    background-color: #ecfdf5;
+    color: #047857;
+}
+
+.badge-english {
+    background-color: #fce7f3;
+    color: #be185d;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+#logo {
+    font-size: 28px;
+    margin-right: 10px;
+}
+
+#logo2 {
+    align-items: center;
+}
+h4 {
+    color: #ffffff;
+    font-weight: 600;
+}
+

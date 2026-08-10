@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Focus Timer</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="style-focus.css">
+</head>
+<body>
+
+    <div class="d-flex">
+        <div class="sidebar-wrapper">
+            <div>
+                <a href="#" class="text-white text-decoration-none d-flex align-items-center mb-4" id="logo2">
+                    <i class="fa-solid fa-graduation-cap" id="logo"></i>
+                    <h4 class="mb-0">StudyBuddy</h4><span>AI</span>
+                </a>
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fa-solid fa-chart-pie me-2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="plane.html" class="nav-link">
+                            <i class="fa-solid fa-calendar-days me-2"></i> Study Planner
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="to-do.html" class="nav-link">
+                            <i class="fa-solid fa-list-check me-2"></i> To-Do List
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="focus-time.html" class="nav-link active">
+                            <i class="fa-solid fa-clock me-2"></i> Focus Timer
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="progress.html" class="nav-link">
+                            <i class="fa-solid fa-chart-line me-2"></i> Progress
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="achievements.html" class="nav-link">
+                            <i class="fa-solid fa-trophy me-2"></i> Achievements
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fa-solid fa-gear me-2"></i> Settings
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <a href="Home.html" class="nav-link text-white-50">
+                    <i class="fa-solid fa-right-from-bracket me-2"></i> Log out
+                </a>
+            </div>
+        </div>
+        <div class="w-100 main-wrapper">
+            <div class="main-content p-4 p-md-5 m-2 d-flex flex-column justify-content-between">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                        <h2 class="fw-bold text-dark mb-1">Focus Timer</h2>
+                        <p class="text-muted small mb-0">Stay focused with Pomodoro technique</p>
+                    </div>
+                <div>
+                    <i class="fa-solid fa-bars fs-4 text-secondary"
+                        style="cursor: pointer; position: absolute; right: 25px; top: 50px;"></i>
+                </div>
+                    <button class="btn btn-link text-dark p-0"><i class="bi bi-list fs-3"></i></button>
+                </div>
+                <div class="d-flex justify-content-center gap-3 mb-4">
+                    <button class="mode-btn active">
+                        <i class="bi bi-clock"></i> Pomodoro
+                    </button>
+                    <button class="mode-btn">
+                        <i class="bi bi-cup-hot"></i> Short Break
+                    </button>
+                </div>
+                <div class="timer-container mb-4">
+                    <svg class="timer-svg" viewBox="0 0 240 240">
+                        <circle class="timer-circle-bg" cx="120" cy="120" r="110"></circle>
+                        <circle class="timer-circle-progress" cx="120" cy="120" r="110"></circle>
+                    </svg>
+                    <div class="timer-text-box">
+                        <div class="timer-clock" id="clock-display">25:00</div>
+                        <div class="timer-label">Time to focus!</div>
+                        <div class="plant-icon"><i class="fa-solid fa-seedling" style="color: rgb(12, 182, 6);"></i></div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center gap-3 mb-5">
+                    <button class="btn-timer-control btn-timer-start" id="start-btn">
+                        <i class="bi bi-play-fill me-1"></i> Start
+                    </button>
+                    <button class="btn-timer-control" id="pause-btn">Pause</button>
+                    <button class="btn-timer-control" id="reset-btn">Reset</button>
+                </div>
+                <div class="tip-box">
+                <i class="fa-solid fa-lightbulb" style="color: rgb(255, 212, 59);"></i>
+                    <span><strong>Tip:</strong> Focus for 25 minutes and take a 5-minute break.</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+    <script>
+        let timeLeft = 25 * 60;
+        let timerId = null;
+        const totalDuration = 25 * 60;
+        const initialDashOffset = 172;
+        const maxOffset = 691;
+
+        const clockDisplay = document.getElementById('clock-display');
+        const startBtn = document.getElementById('start-btn');
+        const pauseBtn = document.getElementById('pause-btn');
+        const resetBtn = document.getElementById('reset-btn');
+        const progressCircle = document.querySelector('.timer-circle-progress');
+
+        function updateDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            clockDisplay.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+
+            const fractionUsed = (totalDuration - timeLeft) / totalDuration;
+            const offset = initialDashOffset + (fractionUsed * (maxOffset - initialDashOffset));
+            progressCircle.style.strokeDashoffset = offset;
+        }
+
+        startBtn.addEventListener('click', () => {
+            if (timerId !== null) return;
+            timerId = setInterval(() => {
+                if (timeLeft > 0) {
+                    timeLeft--;
+                    updateDisplay();
+                } else {
+                    clearInterval(timerId);
+                    timerId = null;
+                    alert("Time's up! Take a short break.");
+                }
+            }, 1000);
+        });
+
+        pauseBtn.addEventListener('click', () => {
+            clearInterval(timerId);
+            timerId = null;
+        });
+
+        resetBtn.addEventListener('click', () => {
+            clearInterval(timerId);
+            timerId = null;
+            timeLeft = 25 * 60;
+            updateDisplay();
+            progressCircle.style.strokeDashoffset = initialDashOffset;
+        });
+    </script>
+</body>
+
+</html>

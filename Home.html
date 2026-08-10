@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="style-home.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold text-primary">
+                <i class="fa-solid fa-graduation-cap" id="logo"></i>StudyBuddy AI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button class="btn btn-outline-primary" id="loginBtn">login</button>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container hero-section py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold">Study Smarter, <span class="text-primary">Not Harder.</span></h1>
+                <p class="lead text-secondary mt-4">
+                    Your AI-powered study companion helps you create study plans, stay focused, organize your tasks, and
+                    achieve your goals.
+                </p>
+                <a href="dashboard.html"><button class="btn btn-primary btn-lg mt-3">Get Started</button></a>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="assents/Student.png" alt="Student" class="img-fluid hero-image">
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 py-4 bg-white rounded-4 shadow-sm">
+        <div class="row text-center g-4 justify-content-between">
+            <div class="col-sm-6 col-md-3 d-flex align-items-center justify-content-center gap-3">
+                <div class="stat-icon-wrapper">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <div class="text-start">
+                    <h2 class="mb-0 fw-bold text-dark fs-3">10K+</h2>
+                    <p class="mb-0 text-muted small">Students</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 d-flex align-items-center justify-content-center gap-3">
+                <div class="stat-icon-wrapper">
+                    <i class="fa-solid fa-user-clock"></i>
+                </div>
+                <div class="text-start">
+                    <h2 class="mb-0 fw-bold text-dark fs-3">50K+</h2>
+                    <p class="mb-0 text-muted small">Study Hours</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 d-flex align-items-center justify-content-center gap-3">
+                <div class="stat-icon-wrapper">
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <div class="text-start">
+                    <h2 class="mb-0 fw-bold text-dark fs-3">95%</h2>
+                    <p class="mb-0 text-muted small">Satisfaction</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 d-flex align-items-center justify-content-center gap-3">
+                <div class="stat-icon-wrapper">
+                    <i class="fa-solid fa-hexagon-nodes"></i>
+                </div>
+                <div class="text-start">
+                    <h2 class="mb-0 fw-bold text-dark fs-3">24/7</h2>
+                    <p class="mb-0 text-muted small">AI Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-box">
+            <button class="close-btn" id="closeLogin">&times;</button>
+            <h2>Welcome Back!</h2>
+            <p class="login-subtitle">Log in to continue to StudyBaddy AI</p>
+            <form id="loginForm">
+                <label for="LoginEmail">Email</label>
+                <input type="email" id="LoginEmail" placeholder="Enter your email" required>
+                <label for="loginPass">Password</label>
+                <input type="password" id="LoginPass" placeholder="Enter your password" required>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+                <button type="submit" class="login-submit">Log in</button>
+            </form>
+            <p class="signup-text">Don't have an account? <a href="">Sign Up</a></p>
+        </div>
+    </div>
+
+
+    <div class="signup-overlay" id="signupOverlay">
+        <div class="signup-box">
+            <button class="close-btn" id="closeSignup">&times;</button>
+            <h2>Creat Account</h2>
+            <p class="signup-subtitle">Sign up tp start using StudyBaddy AI</p>
+            <form id="">
+                <label for="signupName">Full Name</label>
+
+                <input type="text" id="signupName" placeholder="Enter your name" required>
+
+                <label for="signupEmail">Email</label>
+
+                <input type="email" id="signupEmail" placeholder="Enter your email" required>
+
+                <label for="signupPass">Password</label>
+
+                <input type="password" id="signupPass" placeholder="Creat a password" required>
+
+                <button type="submit" class="signup-submit"> Sign Up</button>
+            </form>
+            <p class="already-account">Already have an account? <a href="#" id="backToLogin">Log in</a></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plane</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="style-plane.css">
+</head>
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <div class="sidebar-wrapper">
+            <div>
+                <a href="#" class="text-white text-decoration-none d-flex align-items-center mb-4" id="logo2">
+                    <i class="fa-solid fa-graduation-cap" id="logo"></i>
+                    <h4 class="mb-0">StudyBuddy AI</h4>
+                </a>
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">
+                            <i class="fa-solid fa-chart-pie me-2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="plane.html" class="nav-link active">
+                            <i class="fa-solid fa-calendar-days me-2"></i> Study Planner
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="to-do.html" class="nav-link">
+                            <i class="fa-solid fa-list-check me-2"></i> To-Do List
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="focus-time.html" class="nav-link">
+                            <i class="fa-solid fa-clock me-2"></i> Focus Timer
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="progress.html" class="nav-link">
+                            <i class="fa-solid fa-chart-line me-2"></i> Progress
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="achievements.html" class="nav-link">
+                            <i class="fa-solid fa-trophy me-2"></i> Achievements
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fa-solid fa-gear me-2"></i> Settings
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <a href="Home.html" class="nav-link text-white-50">
+                    <i class="fa-solid fa-right-from-bracket me-2"></i> Log out
+                </a>
+            </div>
+        </div>
+
+        <div class="main-content-wrapper">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="fw-bold mb-1">Study Planner</h2>
+                    <p class="text-muted m-0">Plan your study schedule and stay organized</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-bars fs-4 text-secondary" style="cursor: pointer;"></i>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="card p-4 dashboard-card h-100">
+                        <h5 class="fw-bold text-dark mb-4">Create Your Plan</h5>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-secondary small">Subject</label>
+                                <input type="text" class="form-control" placeholder="e.g. Mathematics">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-secondary small">Exam Date</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-secondary small">Hours per Day</label>
+                                <select class="form-select text-muted">
+                                    <option selected>Select hours</option>
+                                    <option value="1">1 Hour</option>
+                                    <option value="2">2 Hours</option>
+                                    <option value="3">3 Hours</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold text-secondary small">Study Preference
+                                    (Optional)</label>
+                                <div class="d-flex gap-2">
+                                    <button type="button"
+                                        class="btn btn-outline-light text-dark border w-50 py-2 d-flex align-items-center justify-content-center gap-2 rounded-3 small-btn"><i
+                                            class="fa-solid fa-sun text-warning"></i> Morning</button>
+                                    <button type="button"
+                                        class="btn btn-outline-light text-dark border w-50 py-2 d-flex align-items-center justify-content-center gap-2 rounded-3 small-btn"><i
+                                            class="fa-solid fa-moon text-secondary"></i> Evening</button>
+                                </div>
+                            </div>
+                            <button type="button"
+                                class="btn btn-primary w-100 py-2 fw-semibold rounded-3 d-flex align-items-center justify-content-center gap-2">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate Plan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card p-4 dashboard-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="fw-bold text-dark mb-4">Your Study Plan</h5>
+
+                            <div class="timeline-container px-2">
+                                <div class="timeline-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <small class="text-muted d-block fw-semibold">Day 1 - 10 Aug</small>
+                                        <span class="fw-semibold text-dark">Algebra Basics</span>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">2.5 hrs</span>
+                                </div>
+                                <div class="timeline-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <small class="text-muted d-block fw-semibold">Day 2 - 11 Aug</small>
+                                        <span class="fw-semibold text-dark">Algebra Practice</span>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">2.5 hrs</span>
+                                </div>
+                                <div class="timeline-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <small class="text-muted d-block fw-semibold">Day 3 - 12 Aug</small>
+                                        <span class="fw-semibold text-dark">Geometry</span>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">2.5 hrs</span>
+                                </div>
+                                <div class="timeline-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <small class="text-muted d-block fw-semibold">Day 4 - 13 Aug</small>
+                                        <span class="fw-semibold text-dark">Trigonometry</span>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">2.5 hrs</span>
+                                </div>
+                                <div class="timeline-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <small class="text-muted d-block fw-semibold">Day 5 - 14 Aug</small>
+                                        <span class="fw-semibold text-dark">Revision</span>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">2.5 hrs</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-end mt-4">
+                            <button class="btn btn-outline-primary px-4 py-2 rounded-3 fw-semibold small-btn"><i
+                                    class="fa-solid fa-download me-2"></i>Download Plan</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
